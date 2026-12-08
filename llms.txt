@@ -1,0 +1,61 @@
+# Oracle CX Storyboard Series
+
+> Free, illustrated, beginner-friendly guides to Oracle Fusion Cloud applications (CX Sales, Subscription Management, Order Management, Receivables, Revenue Management, Fusion Service, Incentive Compensation and Oracle Integration Cloud). Every chapter follows one fictional vending company, ABC Corporation in Denver, through a worked example with real numbers, and checks each step against Oracle's documentation.
+
+Written by Venil Tirou, Oracle CX functional consultant. Independent educational resource; not affiliated with or endorsed by Oracle. ABC Corporation, its customers and all figures are fictional.
+
+## Start here
+
+- [Oracle CX Storyboard Series — Table of Contents](https://veniltirou.github.io/lead-to-revenue-storyboard/docs/): Site map for the Oracle CX Storyboard Series: visual, story-driven guides to Oracle Fusion applications for beginners.
+- [eLearning Videos — Narrated Oracle Fusion Storyboards](https://veniltirou.github.io/lead-to-revenue-storyboard/videos/): Short narrated videos of the Oracle CX Storyboard Series: Oracle Fusion concepts for beginners, told through the story of ABC Corporation.
+- [The World of ABC Corporation](https://veniltirou.github.io/lead-to-revenue-storyboard/abc-world/): Who the company is, who works there, who it sells to, and what it runs on Oracle Fusion. The context every other chapter assumes — read it first, or come back when a name feels unfamiliar.
+
+## Sales and customer data
+
+- [Chapter 1: Lead-to-Revenue Overview](https://veniltirou.github.io/lead-to-revenue-storyboard/): The complete 15-scene end-to-end storyboard — from marketing campaign through to subscription renewal — showing how all Oracle CX products connect across a single B2B deal.
+- [Foundation: Customer Data Management](https://veniltirou.github.io/lead-to-revenue-storyboard/customer-data-management/): Before any deal can be sold, the customer data underneath it must be trusted. A 15-panel storyboard that resolves three duplicate records into one golden record — duplicate matching, survivorship,…
+- [A Day in Sales Force Automation](https://veniltirou.github.io/lead-to-revenue-storyboard/sales-force-automation-one-day/): A 10-scene storyboard following one full day of James across every core Oracle CX Sales Force Automation feature — leads, opportunities, quota, forecasting and AI-assisted tools — including his first…
+- [Chapter 4: Oracle Commerce — Mile High City Bank Orders Online](https://veniltirou.github.io/lead-to-revenue-storyboard/commerce-mile-high/): A bank opens a new branch and orders vending online — no quote, no sales rep. How the B2B account model, sub-account inheritance and the contract decide everything the buyer sees before she even logs…
+
+## Order to cash, subscriptions and revenue
+
+- [Chapter 7: One Machine, Order to Cash — Berkley Automobiles](https://veniltirou.github.io/lead-to-revenue-storyboard/order-to-cash-berkley/): James's 24-month vending deal with Berkley Automobiles, followed through Oracle Fusion: Order Management orchestration, pause and jeopardy, asset and install, two billing sources in Receivables, and why recognized revenue isn't the cash.
+- [Advanced: Quote-to-Cash Across Oracle Fusion](https://veniltirou.github.io/lead-to-revenue-storyboard/quote-to-cash/): One XYZ Corporation deal, 10 beverage units on a 36-month subscription, followed through eight connected Fusion applications: from the signed quote to recognized revenue and a closed service ticket,…
+- [Chapter 2: Oracle Subscription Management](https://veniltirou.github.io/lead-to-revenue-storyboard/subscription-management/): A 7-storyboard deep dive covering the full subscription lifecycle, integration architecture, health metrics, quote-to-cash flow, upsell and cross-sell scenarios.
+- [Advanced: Usage Billing — Allowance, Rollover & Overage](https://veniltirou.github.io/lead-to-revenue-storyboard/usage-billing-deep-dive/): How usage-based charges really settle — allowances, rollover of unused units, overage rates and the minimum-commit true-up at period close.
+- [Advanced: The Compound Mid-Term Amendment](https://veniltirou.github.io/lead-to-revenue-storyboard/compound-amendment-deep-dive/): A data-level walkthrough of a compound mid-term amendment in Oracle Subscription Management — proration, an ASC 606 modification, a usage true-up, co-terming and supersede-style versioning.
+- [Advanced: The Anniversary Renewal Promotion](https://veniltirou.github.io/lead-to-revenue-storyboard/renewal-promotion-deep-dive/): A governed, time-boxed renewal discount in Oracle Subscription Management — modeled as a $250 credit marking the US 250th anniversary, showing the discount rule, the renewal version, and how billing and revenue differ.
+
+## Fusion Service
+
+- [Chapter 5: The Vending Machine That Called for Help — RMA, Loaner and Depot Repair](https://veniltirou.github.io/lead-to-revenue-storyboard/rma-loaner-repair/): A connected vending machine at Mile High City Bank predicts its own failure and opens a service request. Follow the RMA, the loaner and the depot repair that bring it home.
+- [Chapter 6: Alex Turns the Fix into Knowledge — Knowledge Articles in Fusion B2B Service](https://veniltirou.github.io/lead-to-revenue-storyboard/knowledge-articles/): Alex turns a resolved service request into a knowledge article in Oracle Fusion B2B Service: draft from the SR, user groups, optional approval, versions, reuse, and a customer who solves it herself.
+
+## Incentive Compensation
+
+- [Foundation: Sales Performance Management — The Landscape](https://veniltirou.github.io/lead-to-revenue-storyboard/sales-performance-management/): The map before the detail — what Oracle SPM is, the six capabilities under it (territory, quota, incentive compensation, coaching, gamification and analytics), how they chain together, and how they…
+- [Foundation: Incentive Compensation — The Big Picture](https://veniltirou.github.io/lead-to-revenue-storyboard/ic-overview/): One picture of the whole commission factory — the applications that feed Oracle Fusion Incentive Compensation, the collect, credit, rollup, classify, calculate and pay steps, and where the money goes…
+- [Chapter 3: Oracle Incentive Compensation](https://veniltirou.github.io/lead-to-revenue-storyboard/incentive-compensation/): How James earns his commission on the XYZ Corporation deal — compensation plans, rate tables, calculation engine, payment processing and analytics.
+- [Three Transactions, One Paycheck](https://veniltirou.github.io/lead-to-revenue-storyboard/ic-three-transactions/): Three sales, one rep, one October. One becomes a commission, one a bonus, and one produces nothing at all. Follows all three through every stage of Oracle Incentive Compensation — and sorts out the objects that sit closest together.
+- [One Deal, Three Credits — The Route 66 Automobiles Story](https://veniltirou.github.io/lead-to-revenue-storyboard/route66-three-credits/): James closes a $150,000 deal with Route 66 Automobiles — but Sarah manages him and Jeff co-sold it.
+- [I6: From Order to Earnings — One Order, Fifteen Credits, One Paycheck](https://veniltirou.github.io/lead-to-revenue-storyboard/order-to-earnings/): A $60,000 order becomes fifteen credits worth $180,000, and $1,200 for a junior rep. Lisa puts every step of Oracle Incentive Compensation on the projector: collect, credit, roll up, classify and calculate.
+- [I7: Five Questions Before Payday — Where Did Leila's $600 Go?](https://veniltirou.github.io/lead-to-revenue-storyboard/five-questions-before-payday/): Leila's first solo deal shows $12,000 of credit and $0 earned. Lisa asks five questions in Oracle's order, and the fifth finds a new product's credit category sitting outside her plan.
+- [I8: When the Cash Arrives — Paid Only When the Shop Pays](https://veniltirou.github.io/lead-to-revenue-storyboard/when-the-cash-arrives/): Leila is about to sell Winter Warm-Up, a program that pays only when a shop's cash arrives. Lisa walks her through last winter: three shops booked $2,700, two paid $2,100, and the rep earned $210.
+- [I9 Quick Take: Why $5,000 Pays $90 — The Interpolated Rate](https://veniltirou.github.io/lead-to-revenue-storyboard/interpolated-rate/): A one-scene Quick Take on Oracle's interpolated rate: with tiers of $10, $40, $100 and $2,000, $5,000 of credit pays $90, because full tiers pay in full and the current tier pays its share.
+- [I10: One Deal, Two Branches — Credit When Another Site Ships It](https://veniltirou.github.io/lead-to-revenue-storyboard/one-deal-two-branches/): Leila sells a $60,000 contract in Denver that ships from Cheyenne, then Gunnison, then Colorado Springs. Lisa shows how the source system's 70/30 split and the rollup hierarchy credit every rep and their own manager, with no change in Incentive Compensation.
+- [I5: Leila's Nine-Month Runway — A Recoverable Draw, Month by Month](https://veniltirou.github.io/lead-to-revenue-storyboard/leila-runway/): A new rep, an empty pipeline and a guaranteed $5,000 a month. Follows a recoverable draw month by month: the top-ups, the peak balance, and why her pay stays flat while her earnings climb.
+- [When the Payment Isn't Final — Draws, Recovery, Takeback and Giveback](https://veniltirou.github.io/lead-to-revenue-storyboard/payment-not-final/): Money paid before it was earned, and money reclaimed after it was paid. How a draw guarantees a rep's floor while quietly running a tab, and how a takeback reverses commission on an invoice that…
+- [When the Rep Says the Number Is Wrong — Disputes](https://veniltirou.github.io/lead-to-revenue-storyboard/disputes/): James can't find credit for a deal he closed. What turns that from a lost email into a tracked record with an owner, a status and a decision — and why a rejected dispute is still the process working.
+- [Incentive Compensation — Setup and Data Reference](https://veniltirou.github.io/lead-to-revenue-storyboard/ic-reference/): Two maps rather than a story — every Incentive Compensation setup screen and scheduled process in dependency order, and which of that data can be bulk loaded through Import Management.
+
+## Oracle Integration Cloud
+
+- [Oracle Integration Cloud](https://veniltirou.github.io/lead-to-revenue-storyboard/oic-integrations/): A 12-scene storyboard showing how Oracle Integration Cloud (OIC) connects a non-Oracle, third-party SaaS order system to ABC Corporation's Oracle environment — built by a summer intern, with the real…
+- [The Friday Debrief (OIC)](https://veniltirou.github.io/lead-to-revenue-storyboard/friday-debrief/): A 10-scene follow-up to "Oracle Integration Cloud" — Harrison walks James through the same build again, this time entirely in plain language, using the real payloads only as visual backup so James…
+- [Advanced: OIC Under the Hood — What Home, Sweet Home Never Sees](https://veniltirou.github.io/lead-to-revenue-storyboard/oic-under-the-hood/): A 7-scene, phase-by-phase walkthrough of the same OIC build from "Oracle Integration Cloud" and "The Friday Debrief" — OAuth, the real Oracle field names and REST resource, and the fault path,…
+- [Advanced: The One-Off — An OIC Replenishment Integration for a Single Hilltop Site](https://veniltirou.github.io/lead-to-revenue-storyboard/oic-replenishment-one-off/): A one-off replenishment integration — a remote HSH hilltop site whose route driver logs low-stock items from a non-Oracle mobile app, creating a purchase requisition in Oracle Procurement via the…
+
+## Optional
+
+- [Sitemap](https://veniltirou.github.io/lead-to-revenue-storyboard/sitemap.xml)
+- [Source repository](https://github.com/veniltirou/lead-to-revenue-storyboard)
